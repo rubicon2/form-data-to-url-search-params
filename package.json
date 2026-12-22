@@ -1,0 +1,38 @@
+{
+  "name": "form-data-to-url-search-params",
+  "version": "1.0.0",
+  "description": "A typescript library to turn a FormData object into a URLSearchParams object, since typescript complains if you try to initialize URLSearchParams with FormData",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./dist/index.mjs",
+      "types": "./dist/index.d.mts"
+    }
+  },
+  "scripts": {
+    "build": "pnpm clean && pnpm tsc",
+    "build:watch": "pnpm clean && pnpm tsc",
+    "clean": "rm -rf ./dist",
+    "lint": "pnpm biome check",
+    "lint:fix": "pnpm biome check --fix",
+    "test": "pnpm vitest run",
+    "test:watch": "pnpm vitest",
+    "prepare": "pnpm lint:fix && pnpm test && pnpm build"
+  },
+  "keywords": [
+    "typescript",
+    "formdata",
+    "urlsearchparams"
+  ],
+  "author": "rubicon2",
+  "license": "MIT",
+  "packageManager": "pnpm@10.30.3",
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@tsconfig/node16": "^16.1.10",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
